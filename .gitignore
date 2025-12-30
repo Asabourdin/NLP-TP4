@@ -1,1 +1,12 @@
 .venv
+
+/distilbert-base-uncased-finetuned-emotion
+/lr5e5_ep3_bs32_wd001_out
+/lr3e5_ep3_bs32_wd001_out
+/lr1e5_ep5_bs32_wd001_out
+/lr3e5_ep3_bs128_wd001_warm500_out
+/lr3e5_ep5_bs32_wd01_warm500_out
+
+/model_distilbert-base-uncased_out
+/model_bert-base-uncased_out
+/model_roberta-base_out
